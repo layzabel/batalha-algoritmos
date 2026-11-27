@@ -1,7 +1,7 @@
 # Batalha dos Algoritmos de Ordenação: Insertion Sort
 
 Projeto Final de Projeto e Análise de Algoritmos.
-Aluno(a): SEU NOME COMPLETO
+Aluna: Layz Izabel Roriz Ardizzon 
 
 ## O que tem aqui
 
